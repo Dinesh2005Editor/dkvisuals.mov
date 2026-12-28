@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 555 167" fill-rule="evenodd">
+<title>Dinesh Kumar S</title>
+<defs>
+<linearGradient id="silver" x2=".13" y2="1"><stop stop-color="white"/><stop offset=".46" stop-color="#f5f6f7"/><stop offset="1" stop-color="#bfc2c7"/></linearGradient>
+<linearGradient id="white" x2=".15" y2="1"><stop stop-color="white"/><stop offset=".9" stop-color="#eceef1"/></linearGradient>
+<path id="s" d="M76 24H55Q55 17 48 17H28Q22 17 22 22Q22 27 29 27L54 29Q77 30 77 49V54Q77 76 52 76H25Q0 76 0 53H22Q22 59 30 59H49Q56 59 56 53Q56 48 48 48L24 46Q1 45 1 25V21Q1 0 25 0H52Q76 0 76 24Z"/>
+</defs>
+<g transform="translate(14 1) skewX(-9)" fill="url(#white)">
+<path d="M0 0H48Q80 0 80 31V44Q80 75 48 75H0ZM22 18V57H43Q58 57 58 42V33Q58 18 43 18Z"/>
+<path d="M88 0H110V75H88Z"/>
+<path d="M119 0H146L177 45V0H198V75H172L140 30V75H119Z"/>
+<path d="M207 0H277V17H229V29H273V45H229V58H277V75H207Z"/>
+<use href="#s" x="283" y="-.5"/>
+<path d="M368 0H390V28H424V0H446V75H424V46H390V75H368Z"/>
+</g>
+<g transform="translate(14 90) skewX(-9)" fill="url(#silver)">
+<path d="M0 0H22V28H29L53 0H80L47 37L81 75H53L29 47H22V75H0Z"/>
+<path d="M82 0H104V44Q104 57 116 57H126Q138 57 138 44V0H160V47Q160 76 129 76H113Q82 76 82 47Z"/>
+<path d="M169 0H201L218 44L235 0H267V75H246V29L228 75H208L190 29V75H169Z"/>
+<path d="M271 75L301 0H331L361 75H337L332 62H299L294 75ZM305 46H326L315.5 17Z"/>
+<path d="M365 0H419Q443 0 443 22V28Q443 45 429 49L447 75H421L406 52H387V75H365ZM387 18V35H412Q421 35 421 27V26Q421 18 412 18Z"/>
+<use href="#s" x="468" y="-.5"/>
+</g></svg>
