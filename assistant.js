@@ -51,7 +51,7 @@
     if (matches(/achievement|award|tnskills|competition|சாதனை|போட்டி/)) return [honors.map(t).join('\n\n'),'about'];
     if (matches(/gallery|poster|design work|creative|video|art|visual|காட்சி|வடிவமைப்பு/))
       return [translate('DKVisuals.mov covers poster design, branding, presentation design and motion concepts. The gallery shows portfolio studies; original posted work is linked on Instagram.', 'DKVisuals.mov சுவரொட்டி, பிராண்டிங், விளக்கக்காட்சி மற்றும் இயக்க வடிவமைப்புகளை உருவாக்குகிறது. கேலரியில் மாதிரி வடிவமைப்புகள் உள்ளன; Instagram-ல் வெளியிடப்பட்ட படைப்புகளையும் பார்க்கலாம்.'),'gallery'];
-    if (matches(/project|prototype|research|engineering|திட்டம்|ஆராய்ச்சி|பொறியியல்/))
+    if (matches(/project|prototype|research|engineering|திட்டம்|திட்டங்கள்|ஆராய்ச்சி|பொறியியல்/))
       return [translate('Explore these engineering projects:', 'பொறியியல் திட்டங்கள்:')+'\n'+projects.map(p=> '• '+t(p.name)).join('\n'),'projects'];
     if (matches(/who|about|dinesh|dk|hello|^hi$|வணக்கம்|யார்/)) return [t(bio),'about'];
     return [translate('I can answer questions about DK’s engineering projects, skills, education, work experience, publications and contact details. I don’t have information outside this portfolio.', 'DK-யின் திட்டங்கள், திறன்கள், கல்வி, அனுபவம், நூல்கள் மற்றும் தொடர்பு விவரங்கள் பற்றி கேட்கலாம். இந்தப் போர்ட்ஃபோலியோவைத் தவிர மற்ற தகவல்கள் என்னிடம் இல்லை.'),null];
